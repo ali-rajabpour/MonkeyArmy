@@ -13,3 +13,6 @@ Screenshot*
 *.mov
 *.mp4
 
+
+# Private planning notes, kept offline.
+docs/MONKEY_ARMY_IMPLEMENTATION_PLAN.md
